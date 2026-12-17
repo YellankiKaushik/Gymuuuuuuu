@@ -64,7 +64,7 @@ test("@a11y mobile navigation, keyboard focus and no overflow", async ({
     .getByRole("navigation", { name: "Mobile primary navigation" })
     .getByRole("link", { name: "Train", exact: true })
     .click();
-  await expect(page).toHaveURL(/\/programs$/);
+  await expect(page).toHaveURL(/\/train$/);
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= window.innerWidth,

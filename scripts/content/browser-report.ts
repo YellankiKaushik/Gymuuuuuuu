@@ -44,7 +44,7 @@ const evidenceSchema = z.object({
 export function collectBrowserEvidence(
   inventory: ReadonlyMap<string, RouteAuditKind>,
   manifest: unknown,
-  directory = "data-imports/route-audit",
+  directory = "route-test-results/audit",
   buildDate: string | null = existsSync(".output/nitro.json")
     ? (
         JSON.parse(readFileSync(".output/nitro.json", "utf8")) as {

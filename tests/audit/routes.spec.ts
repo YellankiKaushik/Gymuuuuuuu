@@ -108,7 +108,7 @@ for (const [path, kind] of cases) {
         [],
       );
     } finally {
-      const directory = "data-imports/route-audit";
+      const directory = "route-test-results/audit";
       mkdirSync(directory, { recursive: true });
       const id = createHash("sha256")
         .update(`${browserName}:${path}`)

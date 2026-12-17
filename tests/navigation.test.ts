@@ -12,7 +12,7 @@ describe('shell manifest', () => {
     }
   })
   it('has exactly the five contracted mobile destinations', () => {
-    expect(navigationItems.filter((item) => item.mobilePrimary).map((item) => item.href)).toEqual(['/', '/learn', '/programs', '/foods', '/progress'])
+    expect(navigationItems.filter((item) => item.mobilePrimary).map((item) => item.href)).toEqual(['/', '/learn', '/train', '/eat', '/track'])
   })
   it('matches navigation aliases and keeps detail routes out of navigation search', () => {
     for (const [query, href] of [['calorie', '/diet-planning'], ['vitamins', '/nutrients'], ['sleep', '/recovery'], ['log workout', '/workout'], ['history', '/workout/history']]) expect(searchNavigation(query ?? '').some((item) => item.href === href)).toBe(true)
@@ -22,6 +22,8 @@ describe('shell manifest', () => {
   it('resolves deep entity navigation and validates sidebar preferences compatibly', () => {
     expect(groupFor('/exercises/unknown')).toBe('learn')
     expect(groupFor('/programs/unknown')).toBe('train')
+    expect(groupFor('/workout/plans')).toBe('train')
+    expect(groupFor('/progress')).toBe('track')
     expect(groupFor('/settings/data/restore')).toBe('settings')
     expect(preferencesSchema.safeParse({ theme: 'system', units: 'metric' }).success).toBe(true)
     expect(preferencesSchema.safeParse({ theme: 'system', units: 'metric', sidebarCollapsed: 'yes' }).success).toBe(false)

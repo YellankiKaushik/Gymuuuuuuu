@@ -54,17 +54,17 @@
     "contentHash": "6a915579f63678de73265e9c615dce37082c292932fba028f4966abcfa81bd67"
   },
   {
-    "documentId": "route:/programs",
+    "documentId": "route:/train",
     "entityType": "route",
-    "entityId": "/programs",
+    "entityId": "/train",
     "entityVersion": null,
     "sourceModule": "phase_01_navigation",
-    "route": "/programs",
+    "route": "/train",
     "title": "Train",
     "normalizedTitle": "train",
     "aliases": [],
     "normalizedAliases": [],
-    "summary": "Find programs and build a schedule around your goals.",
+    "summary": "Connect training knowledge with planning and execution.",
     "keywords": [],
     "headings": [],
     "searchableBody": "",
@@ -78,20 +78,20 @@
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "3c8890e19348419e7363f3fd974c7d39b3330deaa3045b796690231e4fde5837"
+    "contentHash": "ad03965f6affa4c0e5a4ee13d06cd0381428699c5ddecf1558fcfef3abbd7bc2"
   },
   {
-    "documentId": "route:/foods",
+    "documentId": "route:/eat",
     "entityType": "route",
-    "entityId": "/foods",
+    "entityId": "/eat",
     "entityVersion": null,
     "sourceModule": "phase_01_navigation",
-    "route": "/foods",
+    "route": "/eat",
     "title": "Eat",
     "normalizedTitle": "eat",
     "aliases": [],
     "normalizedAliases": [],
-    "summary": "Discover foods with transparent composition data and sources.",
+    "summary": "Connect food knowledge with practical nutrition planning.",
     "keywords": [],
     "headings": [],
     "searchableBody": "",
@@ -105,7 +105,7 @@
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "f611c4b14adb11237a47f5380dcddd308e01ec24a7a8fdb1375af306bf09350e"
+    "contentHash": "77fb3f116cfd7eb4b27d66c15dda50c848e002b161e15f64f7c1b8254b7f6d8a"
   },
   {
     "documentId": "route:/recovery",
@@ -147,17 +147,17 @@
     "contentHash": "bca0f053e5ea361cf9b7aaa4e64009ac50413e75b11ce9148a5cf7f317e73064"
   },
   {
-    "documentId": "route:/progress",
+    "documentId": "route:/track",
     "entityType": "route",
-    "entityId": "/progress",
+    "entityId": "/track",
     "entityVersion": null,
     "sourceModule": "phase_01_navigation",
-    "route": "/progress",
-    "title": "Progress",
-    "normalizedTitle": "progress",
+    "route": "/track",
+    "title": "Track",
+    "normalizedTitle": "track",
     "aliases": [],
     "normalizedAliases": [],
-    "summary": "Optional body progress records and source-labelled analytics.",
+    "summary": "Your optional, device-local personal space.",
     "keywords": [],
     "headings": [],
     "searchableBody": "",
@@ -171,7 +171,7 @@
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "d861c3e4cb70f5c32217a62f80ee9d3ec6eeaec16b3ef443974b3dbd6b6ed718"
+    "contentHash": "94029147d2832d28761de663b6afb408114110291481e383a9b8d96b64879962"
   },
   {
     "documentId": "route:/tools",
@@ -1393,7 +1393,7 @@
     "searchableBody": "",
     "facets": {
       "domain": [
-        "train"
+        "navigation"
       ],
       "visibility": [
         "secondary"
@@ -1401,7 +1401,7 @@
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "b738b389a551576aa613dd3a9638d8690493d62515a1edd28caf7ac4b109a2f0"
+    "contentHash": "a6887901e80fcb97f30a2c77b944a2ee347dd9127ab545b85bdb7a1dcaab468d"
   },
   {
     "documentId": "route:/conditioning/custom",
@@ -1717,7 +1717,7 @@
     "searchableBody": "",
     "facets": {
       "domain": [
-        "navigation"
+        "track"
       ],
       "visibility": [
         "contextual"
@@ -1725,7 +1725,7 @@
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "0fc729dbad29ea0e478c980f00218e88ab0b65c319c5fca33ff938c51ba85161"
+    "contentHash": "a60426d17c2538a63a9e6c715b5ff144d63022d81b7b7e8f1833db59ff6c923f"
   },
   {
     "documentId": "route:/recovery/topics",
@@ -1771,7 +1771,7 @@
     "searchableBody": "",
     "facets": {
       "domain": [
-        "navigation"
+        "track"
       ],
       "visibility": [
         "secondary"
@@ -1779,7 +1779,7 @@
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "83cc0de23d5a9054da91e990fc31182d2be858611f678e1d2d3e821f4c3b2dd7"
+    "contentHash": "77aeacc8e9b11c6aeae25cfa1fa88c344de19add9707a4a215e1955a3c2fe163"
   },
   {
     "documentId": "route:/sleep/log",
@@ -1960,7 +1960,7 @@
     "searchableBody": "",
     "facets": {
       "domain": [
-        "navigation"
+        "train"
       ],
       "visibility": [
         "secondary"
@@ -1968,7 +1968,7 @@
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "c6ea077156c9d284589452b300cba108c725c29bd3d93e2ed16f7cbd6af890af"
+    "contentHash": "a6c7ba0a63d735da2609bce06ffbb062f7a035d93a01a6e374ad0ce0bd377834"
   },
   {
     "documentId": "route:/recovery/settings",
@@ -2217,31 +2217,31 @@
     "contentHash": "8b26cd336b16f8f675b3bbe1fa5e0776c5a867cdf503add7d059236fefdcd7ff"
   },
   {
-    "documentId": "route:/train",
+    "documentId": "route:/programs",
     "entityType": "route",
-    "entityId": "/train",
+    "entityId": "/programs",
     "entityVersion": null,
     "sourceModule": "phase_01_navigation",
-    "route": "/train",
-    "title": "Train",
-    "normalizedTitle": "train",
+    "route": "/programs",
+    "title": "Workout programs",
+    "normalizedTitle": "workout programs",
     "aliases": [],
     "normalizedAliases": [],
-    "summary": "Connect training knowledge with planning and execution.",
+    "summary": "Find programs and build a schedule around your goals.",
     "keywords": [],
     "headings": [],
     "searchableBody": "",
     "facets": {
       "domain": [
-        "navigation"
+        "train"
       ],
       "visibility": [
-        "contextual"
+        "secondary"
       ]
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "113494d090261cdd7cf3d32cd106e275156f185e641a19d232286197bda88e74"
+    "contentHash": "34deb07ae1792f40332c5df0cb9aba2ddf1173e4e5adb5451b7b197fdb192bab"
   },
   {
     "documentId": "route:/workout",
@@ -2346,31 +2346,31 @@
     "contentHash": "95ba55228d014b1f9e084cf909e2d856fdc8752fc747458f99cd8144ea9ddda8"
   },
   {
-    "documentId": "route:/eat",
+    "documentId": "route:/foods",
     "entityType": "route",
-    "entityId": "/eat",
+    "entityId": "/foods",
     "entityVersion": null,
     "sourceModule": "phase_01_navigation",
-    "route": "/eat",
-    "title": "Eat",
-    "normalizedTitle": "eat",
+    "route": "/foods",
+    "title": "Food encyclopedia",
+    "normalizedTitle": "food encyclopedia",
     "aliases": [],
     "normalizedAliases": [],
-    "summary": "Connect food knowledge with practical nutrition planning.",
+    "summary": "Discover foods with transparent composition data and sources.",
     "keywords": [],
     "headings": [],
     "searchableBody": "",
     "facets": {
       "domain": [
-        "navigation"
+        "eat"
       ],
       "visibility": [
-        "contextual"
+        "secondary"
       ]
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "b3eadd2cc1f7f637573f8061681ec92639fe9ce66e1e605b21250e659799b0b5"
+    "contentHash": "cc20624519d89f33a212fdc7da55ef119332dc2ebe402f59a31e7308fcad764a"
   },
   {
     "documentId": "route:/foods/categories",
@@ -3202,7 +3202,7 @@
     "searchableBody": "",
     "facets": {
       "domain": [
-        "navigation"
+        "track"
       ],
       "visibility": [
         "contextual"
@@ -3210,7 +3210,7 @@
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "f933b5ff92f3d561fe6b3203267f03fdf47c20b7b3063c5c66937cf62737b3c3"
+    "contentHash": "491c0bd38bff8c030f5b4570aea24e56c5e26b65e83285a93c43cacbc4de48d5"
   },
   {
     "documentId": "route:/nutrition/custom-foods",
@@ -3375,31 +3375,31 @@
     "contentHash": "7fe81b4c0ea02ba5cad1ce9fb37bff91584affb35933d22b035c626a6f3cff08"
   },
   {
-    "documentId": "route:/track",
+    "documentId": "route:/progress",
     "entityType": "route",
-    "entityId": "/track",
+    "entityId": "/progress",
     "entityVersion": null,
     "sourceModule": "phase_01_navigation",
-    "route": "/track",
-    "title": "Track",
-    "normalizedTitle": "track",
+    "route": "/progress",
+    "title": "Progress",
+    "normalizedTitle": "progress",
     "aliases": [],
     "normalizedAliases": [],
-    "summary": "Your optional, device-local personal space.",
+    "summary": "Optional body progress records and source-labelled analytics.",
     "keywords": [],
     "headings": [],
     "searchableBody": "",
     "facets": {
       "domain": [
-        "navigation"
+        "track"
       ],
       "visibility": [
-        "contextual"
+        "secondary"
       ]
     },
     "publicationStatus": "published",
     "lastReviewedAt": null,
-    "contentHash": "037d67ef74ecb69cf9cb8fbd3f544737cbefd92e9ddcca328d7083cbc506b1d5"
+    "contentHash": "2574dfe4f43306da7a3b77f981f5b951523a0a12d8bae5dde9f08f2cbe980bd5"
   },
   {
     "documentId": "route:/settings",

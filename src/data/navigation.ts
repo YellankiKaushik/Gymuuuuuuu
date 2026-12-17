@@ -161,10 +161,10 @@ export function findModule(path: string): ModuleDefinition | undefined {
 export const primaryNavigation = [
   { title: 'Home', path: '/', icon: 'home' },
   { title: 'Learn', path: '/learn', icon: 'book' },
-  { title: 'Train', path: '/programs', icon: 'dumbbell' },
-  { title: 'Eat', path: '/foods', icon: 'leaf' },
+  { title: 'Train', path: '/train', icon: 'dumbbell' },
+  { title: 'Eat', path: '/eat', icon: 'leaf' },
   { title: 'Recover', path: '/recovery', icon: 'moon' },
-  { title: 'Progress', path: '/progress', icon: 'chart' },
+  { title: 'Track', path: '/track', icon: 'chart' },
   { title: 'Tools', path: '/tools', icon: 'tools' },
   { title: 'Saved', path: '/saved', icon: 'bookmark' },
 ] as const
@@ -183,7 +183,7 @@ export interface NavigationItem {
 }
 const groupPaths: Record<string, readonly string[]> = {
   learn: ['/muscles', '/exercises', '/learn/workout-science', '/nutrients', '/supplements'],
-  train: ['/workout', '/workout/history', '/cardio', '/conditioning'], eat: ['/diet-planning', '/recipes', '/nutrition'], recover: ['/mobility'],
+  train: ['/programs', '/workout', '/workout/history', '/cardio', '/warm-ups'], eat: ['/foods', '/diet-planning', '/recipes', '/nutrition'], track: ['/progress', '/workout/history', '/nutrition/history', '/sleep', '/recovery/history'], recover: ['/mobility'],
 }
 const aliases: Record<string, readonly string[]> = {
   '/diet-planning': ['calorie', 'energy', 'macros', 'targets'], '/tools': ['calorie', 'calculator', 'timer', 'compare'],
@@ -191,13 +191,13 @@ const aliases: Record<string, readonly string[]> = {
   '/workout': ['log workout', 'sets', 'session'], '/workout/history': ['history', 'past sessions'], '/exercises': ['exercise', 'movement'],
   '/learn/workout-science': ['training science', 'rpe', 'rir', 'volume', 'progressive overload', 'methods'],
 }
-const groupIds: Record<string, string> = { Home: 'home', Learn: 'learn', Train: 'train', Eat: 'eat', Recover: 'recover', Progress: 'progress', Tools: 'tools', Saved: 'saved' }
+const groupIds: Record<string, string> = { Home: 'home', Learn: 'learn', Train: 'train', Eat: 'eat', Recover: 'recover', Track: 'track', Tools: 'tools', Saved: 'saved' }
 export const navigationItems: readonly NavigationItem[] = [
   ...primaryNavigation.map((entry, index) => ({
     id: groupIds[entry.title] ?? entry.title.toLowerCase(), label: entry.title, href: entry.path, icon: entry.icon,
     description: findModule(entry.path)?.description ?? 'Your fitness workspace overview.', aliases: aliases[entry.path] ?? [],
     visibility: (index < 6 ? 'primary' : 'secondary') as 'primary' | 'secondary',
-    mobilePrimary: ['Home', 'Learn', 'Train', 'Eat', 'Progress'].includes(entry.title), order: index,
+    mobilePrimary: ['Home', 'Learn', 'Train', 'Eat', 'Track'].includes(entry.title), order: index,
   })),
   ...modules.filter((module) => !primaryNavigation.some((entry) => entry.path === module.path)).map((module, index) => ({
     id: `${['/train', '/eat', '/track'].includes(module.path) ? 'hub-' : ''}${module.path.slice(1).replaceAll('/', '-').replace('$', '')}`, label: module.title, href: module.path,

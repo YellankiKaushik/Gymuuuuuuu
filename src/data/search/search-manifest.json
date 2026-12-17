@@ -3,9 +3,9 @@
   "adapterVersion": "fitness-os-native-index-v1",
   "normalizationVersion": "unicode-nfkc-token-v1",
   "rankingVersion": "field-weights-exact-prefix-bonus-v1",
-  "canonicalDocumentHash": "7b3df4d5ac92f146a203b4c5b1741f44b1e73691d0a65014b219831d8e0f9f5e",
-  "indexHash": "d512000f40b6054f1cc261aed4aa99b91d5c043fbcdb9e17de19f0df3c6a7706",
-  "indexVersion": "83fef1c09dbeeb3e9a28bba1e037a38dbbfa3ec9d05a39ce2cea5d3175b91fa5",
+  "canonicalDocumentHash": "c8286b5c3ca54e989366f15e022911ea3dcc8551560cce30bb60687acdc5746e",
+  "indexHash": "ac2f76a628a8173e4ccfdc172870c44190651851960475180d37ba996f48f703",
+  "indexVersion": "addb656dde1fd25b489938f1e78bc7d2c49dbed63e9426204a0235d625cfc0ba",
   "documentCount": 648,
   "countsByEntityType": {
     "route": 124,
@@ -35,6 +35,6 @@
     "body_measurement": 0,
     "dashboard_widget": 4
   },
-  "builtAt": "2026-10-08T08:08:02.000Z",
+  "builtAt": "2026-12-17T12:45:04.000Z",
   "locale": "en"
 }
