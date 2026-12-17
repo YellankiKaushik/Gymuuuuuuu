@@ -20,7 +20,8 @@ that policy. A Git push alone must not deploy this candidate.
    entry as a static file. Nitro's Vercel preset produces platform output; the local
    production equivalent uses `.output/server/index.mjs` through `npm start`.
 3. Choose **Node.js 24.x** in Build and Deployment settings. Local/CI verification
-   uses Node 24.16.0 and npm 11.9.0 from `.nvmrc`/`packageManager`. Vercel controls
+   requires Node 24.22.1 or a compatible later Node 24 security release and
+   npm >=11.9.0 <12. The committed pins and package metadata are authoritative. Vercel controls
    minor/patch runtime updates, so inspect actual build versions and investigate any
    engine mismatch. Keep `package-lock.json`; do not switch package managers.
 4. Configure the sole required public setting, `VITE_PUBLIC_APP_ORIGIN`, to the
@@ -33,11 +34,14 @@ that policy. A Git push alone must not deploy this candidate.
 
 ## Preview first
 
-5. From a checkout of the release tag, use the current official Vercel CLI to run
-   `vercel link`, choose your own account/project, then `vercel` (without `--prod`).
-   Confirm the CLI identifies **Preview** before proceeding. Connecting the Git
-   repository in project settings does not require enabling automatic deployments.
-   The retained Git policy disables automatic deployments on every branch.
+5. For the Phase 20 candidate, first inspect required CI and cross-browser results
+   for the exact Git commit and obtain explicit owner approval of that SHA. In
+   the existing connected Vercel project, create an owner-controlled **Preview**
+   deployment using server-side Git source at the approved commit. Do not use a
+   local source upload for this release. Confirm the resulting deployment's source
+   SHA matches the approved SHA before testing. The retained Git policy disables
+   automatic deployments on every branch. Do not enable it to work around a
+   missing deployment capability.
 6. Use a separate browser profile and synthetic records on that Preview URL. Check
    SSR and reload/deep links, home/navigation, public content and source links,
    search/favourites/comparisons, programs/workouts, diet/nutrition/recipes,
@@ -63,8 +67,10 @@ that policy. A Git push alone must not deploy this candidate.
     origin before entering real data. Preview URLs, localhost, different ports,
     browser profiles and production are separate IndexedDB profiles. There is no
     automatic transfer or cloud sync. Keep a private external backup before moving.
-11. Create an owner-controlled production build after Preview checks, or stage a
-    production deployment and promote that tested production build. Preview and
+11. After Preview checks and explicit owner approval, create an owner-controlled
+    production build from the same exact approved Git source, or stage a
+    production deployment from that source and promote that tested production build.
+    Confirm the source SHA before promotion. Preview and
     production environment variables may differ; inspect the actual build before
     assigning the production alias. Keep automatic Git deployment disabled
     if you want every release to remain manual. Enabling it later requires a separate
@@ -81,6 +87,6 @@ Official references checked during this pass:
 [TanStack Start with Nitro](https://vercel.com/docs/frameworks/full-stack/tanstack-start),
 [Git deployment controls](https://vercel.com/docs/project-configuration/git-configuration),
 [Node runtime versions](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions),
-[Preview CLI deployment](https://vercel.com/docs/cli/deploy).
+[Git deployments](https://vercel.com/docs/git).
 
 Production deployment remains an owner-controlled action after this runbook.
