@@ -5304,5 +5304,345 @@
       "notes": "Sources, anatomy scope, safety limits and original cue art machine-validated. No independent human or clinical review. Publication does not establish individual suitability."
     },
     "version": "1.0.0"
+  },
+  {
+    "id": "exercise_barbell_bent_over_row",
+    "slug": "barbell-bent-over-row",
+    "displayName": "Barbell bent-over row",
+    "aliases": [],
+    "exerciseType": "resistance-compound",
+    "contentStatus": "published",
+    "reviewRequired": false,
+    "difficulty": "advanced",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "kineticChain": "open",
+    "movementPatternIds": [
+      "pattern_horizontal_pull",
+      "pattern_hinge"
+    ],
+    "equipmentIds": [
+      "equipment_barbell"
+    ],
+    "environmentTags": [
+      "commercial-gym"
+    ],
+    "goalTags": [
+      "general-fitness"
+    ],
+    "summary": "A barbell row from a hip-hinged stance. This source-scoped record follows ACE's grip, back-position and controlled-lowering cues; it does not prescribe a training dose.",
+    "muscleRoles": [
+      {
+        "muscleId": "muscle_latissimus_dorsi",
+        "role": "context-dependent",
+        "qualifier": "Anatomical context for the source-described shoulder movement during a row; no exercise activation percentage, isolation or comparative training effect is established.",
+        "sourceIds": [
+          "ace_bent_over_row_12",
+          "gray_1918_shoulder_thorax"
+        ]
+      },
+      {
+        "muscleId": "muscle_biceps_brachii",
+        "role": "context-dependent",
+        "qualifier": "Anatomical context for the source-described elbow movement during a row; no exercise activation percentage, isolation or comparative training effect is established.",
+        "sourceIds": [
+          "ace_bent_over_row_12",
+          "gray_1918_upper_arm"
+        ]
+      }
+    ],
+    "technique": {
+      "setup": [
+        "Take a palms-down barbell grip with wrists, elbows and shoulders aligned.",
+        "Lift the bar from its rack, hinge forward at the hips, keep a slight knee bend and maintain a straight back."
+      ],
+      "executionSteps": [
+        "Lower the bar toward the floor until the elbows are straight while keeping the back flat.",
+        "Pull the bar toward the belly while preserving the hip-hinged, flat-back position.",
+        "Lower the bar slowly to the starting position and reset your stance."
+      ],
+      "finishOrReset": "Return the bar to its rack position with control before ending the set.",
+      "rangeOfMotion": "Use the controlled range described by ACE and retain the flat-back position throughout.",
+      "keyCheckpoints": [
+        "Palms face down and the wrists, elbows and shoulders align at setup.",
+        "The back remains flat while the bar is pulled toward the belly."
+      ]
+    },
+    "mistakes": [
+      {
+        "mistake": "Allowing the back to round or change position during the pull.",
+        "whyItMatters": "ACE's instruction specifically calls for a straight and flat back through the hinge and row.",
+        "correction": "Reset the hip hinge and use only a controlled range that preserves the flat-back cue.",
+        "severity": "performance",
+        "sourceIds": [
+          "ace_bent_over_row_12"
+        ]
+      }
+    ],
+    "programmingGuidance": [
+      {
+        "context": "general-fitness",
+        "guidanceStatus": "insufficient-evidence",
+        "setRange": null,
+        "repRange": null,
+        "durationSeconds": null,
+        "restSeconds": null,
+        "loadNotes": "No individual load is inferred.",
+        "qualifier": "The ACE technique page does not provide an individual set, repetition, timed-rest, duration or load prescription.",
+        "confidence": "limited",
+        "sourceIds": [
+          "ace_bent_over_row_12"
+        ]
+      }
+    ],
+    "safety": {
+      "stopSignals": [
+        "Stop the set if control or the described flat-back position cannot be maintained."
+      ],
+      "prerequisites": [
+        "Use a secure barbell rack setup and understand the hip-hinged start position; ACE labels this exercise advanced."
+      ],
+      "notMedicalAdvice": true,
+      "notes": "Technique education only; this record does not establish personal suitability, medical clearance or a guaranteed outcome."
+    },
+    "media": [
+      {
+        "id": "diagram_exercise_barbell_bent_over_row_v1",
+        "kind": "diagram",
+        "provider": "Fitness OS repository",
+        "url": "/media/barbell-bent-over-row-cue.svg",
+        "alt": "Three written sequence cues: hinge with a flat back, pull the bar toward the belly, then lower slowly. A cue sequence, not a complete demonstration or anatomical model.",
+        "license": "Original project artwork; repository-owned",
+        "credit": "Fitness OS / original repository SVG",
+        "reviewStatus": "reviewed",
+        "reviewedAt": "2026-12-17",
+        "whySelected": "The text-and-shape sequence was machine-checked against ACE's written grip and movement cues; no independent human technique review."
+      }
+    ],
+    "sources": [
+      {
+        "id": "ace_bent_over_row_12",
+        "title": "ACE Bent-over Row",
+        "publisher": "American Council on Exercise",
+        "sourceType": "professional-technique-guide",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/12/bent-over-row/",
+        "doi": null,
+        "publicationYear": null,
+        "reviewedAt": "2026-12-17",
+        "notes": "Brief paraphrase of ACE's technique instructions; educational cue, not individualized coaching. The page does not establish an individual set, repetition, rest, duration or load prescription. No injury-prevention or universal suitability claim is inferred. No independent human or clinical review."
+      },
+      {
+        "id": "gray_1918_shoulder_thorax",
+        "title": "Gray, Anatomy of the Human Body, 1918: scapular, thoracic and shoulder muscles (pp. 432–442)",
+        "publisher": "Lea & Febiger; Henry Gray, edited by Warren H. Lewis",
+        "sourceType": "textbook",
+        "url": "https://archive.org/details/anatomyofhumanbo00grayrich/page/432/mode/2up",
+        "doi": null,
+        "publicationYear": null,
+        "reviewedAt": "2026-10-05",
+        "notes": "Historical anatomical description; terminology is modernized in short summaries. Not current training evidence, clinical guidance, individual variation estimates or muscle-activation evidence. No independent human anatomy review. Repository source extract SHA-256: d3b95fadf93bfb113b29cd6c34d08880c9e333bb815f59104dcbb16451da796f. OCR transcription can contain errors; source page remains the authority."
+      },
+      {
+        "id": "gray_1918_upper_arm",
+        "title": "Gray, Anatomy of the Human Body, 1918: arm muscles (pp. 443–445)",
+        "publisher": "Lea & Febiger; Henry Gray, edited by Warren H. Lewis",
+        "sourceType": "textbook",
+        "url": "https://archive.org/details/anatomyofhumanbo00grayrich/page/442/mode/2up",
+        "doi": null,
+        "publicationYear": null,
+        "reviewedAt": "2026-10-05",
+        "notes": "Historical anatomical description; terminology is modernized in short summaries. Not current training evidence, clinical guidance, individual variation estimates or muscle-activation evidence. No independent human anatomy review."
+      }
+    ],
+    "review": {
+      "contentReviewer": "Codex source verification; published_personal_use; no human review",
+      "techniqueReviewedAt": "2026-12-17",
+      "anatomyReviewedAt": "2026-12-17",
+      "safetyReviewedAt": "2026-12-17",
+      "mediaReviewedAt": "2026-12-17",
+      "nextReviewDue": "2027-06-17",
+      "notes": "Technique scope, safety limits and original cue art machine-validated. No independent human or clinical review. Publication does not establish individual suitability."
+    },
+    "version": "1.0.0"
+  },
+  {
+    "id": "exercise_romanian_deadlift",
+    "slug": "romanian-deadlift",
+    "displayName": "Romanian deadlift",
+    "aliases": [],
+    "exerciseType": "resistance-compound",
+    "contentStatus": "published",
+    "reviewRequired": false,
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "laterality": "bilateral",
+    "kineticChain": "open",
+    "movementPatternIds": [
+      "pattern_hinge"
+    ],
+    "equipmentIds": [
+      "equipment_barbell"
+    ],
+    "environmentTags": [
+      "commercial-gym"
+    ],
+    "goalTags": [
+      "general-fitness"
+    ],
+    "summary": "A barbell hip hinge from the front of the thighs. This version follows ACE's slight-knee-bend, hip-back and close-bar cues without assuming an individual training dose.",
+    "muscleRoles": [
+      {
+        "muscleId": "muscle_gluteus_maximus",
+        "role": "context-dependent",
+        "qualifier": "Anatomical context for the source-described hip movement; no exercise activation percentage, isolation or comparative training effect is established.",
+        "sourceIds": [
+          "ace_romanian_deadlift_317",
+          "ace_rdl_2025",
+          "gray_1918_lower_limb"
+        ]
+      },
+      {
+        "muscleId": "muscle_biceps_femoris",
+        "role": "context-dependent",
+        "qualifier": "Anatomical context for the source-described hip hinge; no exercise activation percentage, isolation or comparative training effect is established.",
+        "sourceIds": [
+          "ace_romanian_deadlift_317",
+          "ace_rdl_2025",
+          "gray_1918_lower_limb"
+        ]
+      },
+      {
+        "muscleId": "muscle_semitendinosus",
+        "role": "context-dependent",
+        "qualifier": "Anatomical context for the source-described hip hinge; no exercise activation percentage, isolation or comparative training effect is established.",
+        "sourceIds": [
+          "ace_romanian_deadlift_317",
+          "ace_rdl_2025",
+          "gray_1918_lower_limb"
+        ]
+      },
+      {
+        "muscleId": "muscle_semimembranosus",
+        "role": "context-dependent",
+        "qualifier": "Anatomical context for the source-described hip hinge; no exercise activation percentage, isolation or comparative training effect is established.",
+        "sourceIds": [
+          "ace_romanian_deadlift_317",
+          "ace_rdl_2025",
+          "gray_1918_lower_limb"
+        ]
+      }
+    ],
+    "technique": {
+      "setup": [
+        "Hold the barbell with both hands in front of the thighs; keep a slight bend in both knees and a straight back."
+      ],
+      "executionSteps": [
+        "Push the hips back while lowering the bar toward the floor, keeping the slight knee bend and straight-back position.",
+        "Stop when some tension is felt along the back of the legs; do not force the bar lower than controlled hip movement allows.",
+        "Press the heels into the floor and return to standing, keeping the bar very close to the body."
+      ],
+      "finishOrReset": "Finish standing with the bar in front of the thighs and regain a stable position before repeating.",
+      "rangeOfMotion": "Use the ACE-described point of some tension along the back of the legs as a cue; the page does not require reaching the floor.",
+      "keyCheckpoints": [
+        "Keep a slight bend in the knees and a straight back.",
+        "Move the hips back on the descent and keep the bar close while standing."
+      ]
+    },
+    "mistakes": [
+      {
+        "mistake": "Letting the bar drift away from the body while returning to standing.",
+        "whyItMatters": "ACE's instructions say to keep the bar very close to the body during the return.",
+        "correction": "Guide the bar close to the body while pressing through the heels and standing under control.",
+        "severity": "performance",
+        "sourceIds": [
+          "ace_romanian_deadlift_317"
+        ]
+      }
+    ],
+    "programmingGuidance": [
+      {
+        "context": "general-fitness",
+        "guidanceStatus": "insufficient-evidence",
+        "setRange": null,
+        "repRange": null,
+        "durationSeconds": null,
+        "restSeconds": null,
+        "loadNotes": "No individual load is inferred.",
+        "qualifier": "The ACE technique page does not provide an individual set, repetition, timed-rest, duration or load prescription.",
+        "confidence": "limited",
+        "sourceIds": [
+          "ace_romanian_deadlift_317"
+        ]
+      }
+    ],
+    "safety": {
+      "stopSignals": [
+        "Stop the set if control or the described straight-back position cannot be maintained."
+      ],
+      "prerequisites": [
+        "Understand the barbell setup and be able to maintain the slight knee bend and straight-back position described by ACE; ACE labels this exercise intermediate."
+      ],
+      "notMedicalAdvice": true,
+      "notes": "Technique education only; this record does not establish personal suitability, medical clearance or a guaranteed outcome."
+    },
+    "media": [
+      {
+        "id": "diagram_exercise_romanian_deadlift_v1",
+        "kind": "diagram",
+        "provider": "Fitness OS repository",
+        "url": "/media/romanian-deadlift-cue.svg",
+        "alt": "Three written sequence cues: hold the bar at the thighs, move the hips back, then stand with the bar close. A cue sequence, not a complete demonstration or anatomical model.",
+        "license": "Original project artwork; repository-owned",
+        "credit": "Fitness OS / original repository SVG",
+        "reviewStatus": "reviewed",
+        "reviewedAt": "2026-12-17",
+        "whySelected": "The text-and-shape sequence was machine-checked against ACE's written hip-hinge cues; no independent human technique review."
+      }
+    ],
+    "sources": [
+      {
+        "id": "ace_romanian_deadlift_317",
+        "title": "ACE Romanian Deadlift",
+        "publisher": "American Council on Exercise",
+        "sourceType": "professional-technique-guide",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/317/romanian-deadlift/",
+        "doi": null,
+        "publicationYear": null,
+        "reviewedAt": "2026-12-17",
+        "notes": "Brief paraphrase of ACE's technique instructions; educational cue, not individualized coaching. The page does not establish an individual set, repetition, rest, duration or load prescription. No injury-prevention or universal suitability claim is inferred. No independent human or clinical review."
+      },
+      {
+        "id": "ace_rdl_2025",
+        "title": "Pete McCall — ACE Do it Better: Romanian Deadlift",
+        "publisher": "American Council on Exercise",
+        "sourceType": "professional-technique-guide",
+        "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
+        "doi": null,
+        "publicationYear": null,
+        "reviewedAt": "2026-10-07",
+        "notes": "Technique education, not a studied prescription or injury-prevention guarantee. Unknown publication day stays unknown. No independent human or clinical review."
+      },
+      {
+        "id": "gray_1918_lower_limb",
+        "title": "Gray, Anatomy of the Human Body, 1918: lower-limb muscles (pp. 470–483)",
+        "publisher": "Lea & Febiger; Henry Gray, edited by Warren H. Lewis",
+        "sourceType": "textbook",
+        "url": "https://archive.org/details/anatomyofhumanbo00grayrich/page/470/mode/2up",
+        "doi": null,
+        "publicationYear": null,
+        "reviewedAt": "2026-10-07",
+        "notes": "Historical anatomical description; terminology is modernized in short summaries. Not current training evidence, clinical guidance, individual variation estimates or muscle-activation evidence. No independent human anatomy review. Repository source extract SHA-256: 106482d52309133a42f47bda0cd7a80d8ebd11c97c45e375b9c01f5d37b03789. OCR transcription can contain errors; source page remains the authority."
+      }
+    ],
+    "review": {
+      "contentReviewer": "Codex source verification; published_personal_use; no human review",
+      "techniqueReviewedAt": "2026-12-17",
+      "anatomyReviewedAt": "2026-12-17",
+      "safetyReviewedAt": "2026-12-17",
+      "mediaReviewedAt": "2026-12-17",
+      "nextReviewDue": "2027-06-17",
+      "notes": "Technique scope, safety limits and original cue art machine-validated. No independent human or clinical review. Publication does not establish individual suitability."
+    },
+    "version": "1.0.0"
   }
 ]

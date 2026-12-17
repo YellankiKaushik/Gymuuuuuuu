@@ -3,14 +3,14 @@
   "adapterVersion": "fitness-os-native-index-v1",
   "normalizationVersion": "unicode-nfkc-token-v1",
   "rankingVersion": "field-weights-exact-prefix-bonus-v1",
-  "canonicalDocumentHash": "9ef3725c8dcd6da330113da5d41168020d608c7d0e3fcb1929a354d8af07f5a3",
-  "indexHash": "f2dac4e49ae569fa676e1c44562276d6a53ad24bea1f7bc5a87a1166ee37689b",
-  "indexVersion": "cb45bfcdaa3e43fa166572fa525cbc3e94eb7b0a98f720d4477d8ff6786b500b",
-  "documentCount": 652,
+  "canonicalDocumentHash": "56d0906feba63bab0adad31ac7f69080a0d393a6048a0bc81931e7fd48ba0242",
+  "indexHash": "d8124dc6f15ae6a94c19cae9e4d9ef961563f9d56c3c179f57d957d1dc141a5f",
+  "indexVersion": "638f0c6ac16eefcf367f1632897af7599a3d4ffe74bf5c40bd6fdbb89808f992",
+  "documentCount": 654,
   "countsByEntityType": {
     "route": 124,
     "muscle": 70,
-    "exercise": 36,
+    "exercise": 38,
     "workout_science_topic": 32,
     "workout_program": 4,
     "workout_session": 0,
@@ -35,6 +35,6 @@
     "body_measurement": 0,
     "dashboard_widget": 4
   },
-  "builtAt": "2026-12-17T13:53:41.000Z",
+  "builtAt": "2026-12-17T16:07:07.000Z",
   "locale": "en"
 }

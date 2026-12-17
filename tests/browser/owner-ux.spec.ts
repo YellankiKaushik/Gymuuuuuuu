@@ -2,10 +2,10 @@ import { test, expect, settleLayout } from "./test";
 import AxeBuilder from "@axe-core/playwright";
 
 for (const [timezoneId, instant, local] of [
-  ["UTC", "2026-10-16T04:00:00Z", "2026-10-16T04:00"],
-  ["Asia/Kolkata", "2026-10-16T04:00:00Z", "2026-10-16T09:30"],
-  ["America/Los_Angeles", "2026-10-16T04:00:00Z", "2026-10-15T21:00"],
-  ["Asia/Kolkata", "2026-10-15T18:31:00Z", "2026-10-16T00:01"],
+  ["UTC", "2026-12-18T04:00:00Z", "2026-12-18T04:00"],
+  ["Asia/Kolkata", "2026-12-18T04:00:00Z", "2026-12-18T09:30"],
+  ["America/Los_Angeles", "2026-12-18T04:00:00Z", "2026-12-17T20:00"],
+  ["Asia/Kolkata", "2026-12-18T18:31:00Z", "2026-12-19T00:01"],
 ] as const) {
   test.describe(`${timezoneId} ${local}`, () => {
     test.use({ timezoneId });
@@ -52,7 +52,7 @@ for (const [timezoneId, instant, local] of [
 test("PROG-002 newest active height wins over IndexedDB key order after reopen", async ({
   page,
 }) => {
-  await page.clock.install({ time: new Date("2026-10-16T04:00:00Z") });
+  await page.clock.install({ time: new Date("2026-12-18T04:00:00Z") });
   await page.goto("/progress/weight");
   await expect(page.getByText("Saved in this browser")).toBeVisible();
   await page.evaluate(async () => {

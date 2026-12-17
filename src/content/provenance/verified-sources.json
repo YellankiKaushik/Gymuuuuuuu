@@ -2482,5 +2482,60 @@
       "Simple sequence cues only; not anatomical models, full demonstrations or individualized coaching.",
       "Machine validation only; no independent human review."
     ]
+  },
+  {
+    "id": "ace_bent_over_row_12",
+    "title": "ACE Bent-over Row",
+    "publisher": "American Council on Exercise",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/12/bent-over-row/",
+    "sourceVersion": "Exercise Library 12; inspected difficulty, equipment and written technique",
+    "sourceDate": null,
+    "evidenceType": "professional_summary",
+    "extractedAt": "2026-12-17T16:11:04Z",
+    "lastReviewedAt": "2026-12-17",
+    "reuse": "brief_factual_paraphrase",
+    "rightsReference": "Brief original factual paraphrase with linked attribution. No source photographs, videos, copied text blocks or traced artwork. ACE retains copyright; no open licence or bulk reuse permission is claimed.",
+    "limitations": [
+      "Brief paraphrase of ACE's technique instructions; educational cue, not individualized coaching.",
+      "The page does not establish an individual set, repetition, rest, duration or load prescription.",
+      "No injury-prevention or universal suitability claim is inferred.",
+      "No independent human or clinical review."
+    ]
+  },
+  {
+    "id": "ace_romanian_deadlift_317",
+    "title": "ACE Romanian Deadlift",
+    "publisher": "American Council on Exercise",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/317/romanian-deadlift/",
+    "sourceVersion": "Exercise Library 317; inspected difficulty, equipment and written technique",
+    "sourceDate": null,
+    "evidenceType": "professional_summary",
+    "extractedAt": "2026-12-17T16:11:04Z",
+    "lastReviewedAt": "2026-12-17",
+    "reuse": "brief_factual_paraphrase",
+    "rightsReference": "Brief original factual paraphrase with linked attribution. No source photographs, videos, copied text blocks or traced artwork. ACE retains copyright; no open licence or bulk reuse permission is claimed.",
+    "limitations": [
+      "Brief paraphrase of ACE's technique instructions; educational cue, not individualized coaching.",
+      "The page does not establish an individual set, repetition, rest, duration or load prescription.",
+      "No injury-prevention or universal suitability claim is inferred.",
+      "No independent human or clinical review."
+    ]
+  },
+  {
+    "id": "original_ace_barbell_cues_v1",
+    "title": "Original barbell-exercise sequence cue diagrams",
+    "publisher": "Fitness OS repository",
+    "url": "https://github.com/YellankiKaushik/Gymuuuuuuu/tree/codex/fitness-os-completion/public/media",
+    "sourceVersion": "1.0.0; original text-and-shape sequence cues",
+    "sourceDate": "2026-12-17",
+    "evidenceType": "original_repository_work",
+    "extractedAt": "2026-12-17T16:11:04Z",
+    "lastReviewedAt": "2026-12-17",
+    "reuse": "original_work",
+    "rightsReference": "Original project SVG artwork. No third-party photographs, text blocks, diagrams or traced images are reproduced.",
+    "limitations": [
+      "Sequence cues only; not anatomical models, complete demonstrations or individualized coaching.",
+      "Machine validation only; no independent human review."
+    ]
   }
 ]

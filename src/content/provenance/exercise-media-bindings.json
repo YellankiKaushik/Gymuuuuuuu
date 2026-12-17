@@ -286,5 +286,21 @@
     "url": "/media/cable-chest-fly-cue.svg",
     "sourceId": "original_ace_chest_cues_v1",
     "sha256": "debf02a3d334d02b9718386d70fcbb01d0e382504e2611e913b185c729f82fc6"
+  },
+  {
+    "exerciseId": "exercise_barbell_bent_over_row",
+    "version": "1.0.0",
+    "mediaId": "diagram_exercise_barbell_bent_over_row_v1",
+    "url": "/media/barbell-bent-over-row-cue.svg",
+    "sha256": "22a7a0b4087a8c08222e05c2b0d09d6be2b4bb9ba7ba52d81a963646f7de0164",
+    "sourceId": "original_ace_barbell_cues_v1"
+  },
+  {
+    "exerciseId": "exercise_romanian_deadlift",
+    "version": "1.0.0",
+    "mediaId": "diagram_exercise_romanian_deadlift_v1",
+    "url": "/media/romanian-deadlift-cue.svg",
+    "sha256": "affd67a0753de20df82fd89cb865304409f7662c3a6f0ad997e2589468d7e03a",
+    "sourceId": "original_ace_barbell_cues_v1"
   }
 ]

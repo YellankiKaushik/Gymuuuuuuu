@@ -5,7 +5,7 @@ Content status: **verified subset frozen for owner manual testing**. Unpublished
 | Module | Identities | Published | Backlog |
 | --- | ---: | ---: | ---: |
 | muscles | 70 | 70 | 0 |
-| exercises | 184 | 36 | 148 |
+| exercises | 184 | 38 | 146 |
 | workout-science | 98 | 32 | 66 |
 | programs | 50 | 4 | 46 |
 | foods | 342 | 264 | 78 |
@@ -16,6 +16,6 @@ Content status: **verified subset frozen for owner manual testing**. Unpublished
 | cardio | 202 | 13 | 189 |
 | supplements | 272 | 12 | 260 |
 
-183 route patterns implemented. Current-build browser evidence: 707 passed, 0 failed, 0 unmeasured out of 707 route/record URLs. Stale build or content reports are excluded. 273 food profiles, 10011 numeric food values. Every remaining identity and its pending-source reason appears in the JSON report.
+183 route patterns implemented. Current-build browser evidence: 709 passed, 0 failed, 0 unmeasured out of 709 route/record URLs. Stale build or content reports are excluded. 273 food profiles, 10011 numeric food values. Every remaining identity and its pending-source reason appears in the JSON report.
 
 No independent human review is claimed. Missing media, licensing restrictions and unmeasured UI states remain explicit. Content coverage does not imply production, clinical or manual-device verification.

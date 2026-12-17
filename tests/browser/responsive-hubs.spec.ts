@@ -9,6 +9,8 @@ const routes = [
   ["Decline push-up", "/exercises/decline-push-up"],
   ["Dumbbell chest fly", "/exercises/dumbbell-chest-fly"],
   ["Cable chest fly", "/exercises/cable-chest-fly"],
+  ["Barbell bent-over row", "/exercises/barbell-bent-over-row"],
+  ["Romanian deadlift", "/exercises/romanian-deadlift"],
 ] as const;
 const viewports = [
   [320, 800],

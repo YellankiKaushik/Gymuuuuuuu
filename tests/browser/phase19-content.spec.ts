@@ -128,6 +128,8 @@ const publicRoutes = [
   ["/exercises/dumbbell-bench-press", "Dumbbell bench press"],
   ["/exercises/forward-lunge", "Forward lunge"],
   ["/exercises/dumbbell-romanian-deadlift", "Dumbbell Romanian deadlift"],
+  ["/exercises/barbell-bent-over-row", "Barbell bent-over row"],
+  ["/exercises/romanian-deadlift", "Romanian deadlift"],
   ["/programs/full-body-3-day-foundation", "Three-Day Full-Body Foundation"],
   ["/supplements/ingredients/ingredient-beta-alanine", "Beta-Alanine"],
   [
