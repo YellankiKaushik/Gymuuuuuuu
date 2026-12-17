@@ -4,8 +4,8 @@
   "sourcesSha256": "2205cdeceebbafece9fe294303c01d7c2a524defa0b63da245bdc3ee10e8cd55",
   "recordIds": ["exercise_barbell_bent_over_row", "exercise_romanian_deadlift"],
   "mediaHashes": {
-    "/media/barbell-bent-over-row-cue.svg": "22a7a0b4087a8c08222e05c2b0d09d6be2b4bb9ba7ba52d81a963646f7de0164",
-    "/media/romanian-deadlift-cue.svg": "affd67a0753de20df82fd89cb865304409f7662c3a6f0ad997e2589468d7e03a"
+    "/media/barbell-bent-over-row-cue.svg": "4786e6db7696fcc6943c76285630ef1d319f7792f70ed3c8c7bc9e182f8bb35b",
+    "/media/romanian-deadlift-cue.svg": "206908657164c6719f4c9ebbda40f0260ec7c20f090fffb8702604b290936d22"
   },
   "reviewMethod": "Inspected ACE difficulty, equipment and technique instructions; recorded brief original paraphrases, explicit limits on unsourced anatomy and training dose, and hash-bound original text-and-shape cue SVGs; no independent human or clinical review."
 }
