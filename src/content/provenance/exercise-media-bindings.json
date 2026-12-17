@@ -254,5 +254,37 @@
     "url": "/media/close-grip-bench-press-cue.svg",
     "sourceId": "original_supporting_exercise_diagrams_v1",
     "sha256": "438ce7f802d738d8c0485428abec7345c92273179405a3e8741abefb63de0a15"
+  },
+  {
+    "exerciseId": "exercise_incline_dumbbell_bench_press",
+    "version": "1.0.0",
+    "mediaId": "diagram_exercise_incline_dumbbell_press_v1",
+    "url": "/media/incline-dumbbell-press-cue.svg",
+    "sourceId": "original_ace_chest_cues_v1",
+    "sha256": "74dad0addd4e75853a767dbf0e06e445468e2ff808cc3a62e00dc20f5a1d9071"
+  },
+  {
+    "exerciseId": "exercise_decline_push_up",
+    "version": "1.0.0",
+    "mediaId": "diagram_exercise_decline_push_up_v1",
+    "url": "/media/decline-push-up-cue.svg",
+    "sourceId": "original_ace_chest_cues_v1",
+    "sha256": "352db31b05d54290a544c39ee9b4663164e7d95a56d137cffe280a56efb08824"
+  },
+  {
+    "exerciseId": "exercise_dumbbell_chest_fly",
+    "version": "1.0.0",
+    "mediaId": "diagram_exercise_dumbbell_chest_fly_v1",
+    "url": "/media/dumbbell-chest-fly-cue.svg",
+    "sourceId": "original_ace_chest_cues_v1",
+    "sha256": "c9fd44dfeb821d443f32c53d43b6fea9f4d6750aa68132d80578b45b33378f1b"
+  },
+  {
+    "exerciseId": "exercise_cable_chest_fly",
+    "version": "1.0.0",
+    "mediaId": "diagram_exercise_cable_chest_fly_v1",
+    "url": "/media/cable-chest-fly-cue.svg",
+    "sourceId": "original_ace_chest_cues_v1",
+    "sha256": "debf02a3d334d02b9718386d70fcbb01d0e382504e2611e913b185c729f82fc6"
   }
 ]

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "ace_incline_chest_press_25",
+    "title": "ACE Incline Chest Press",
+    "publisher": "American Council on Exercise",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/",
+    "sourceVersion": "Exercise Library 25; inspected written setup, execution and spotting guidance",
+    "sourceDate": null,
+    "evidenceType": "professional_summary",
+    "extractedAt": "2026-12-17T14:16:23Z",
+    "lastReviewedAt": "2026-12-17",
+    "reuse": "brief_factual_paraphrase",
+    "rightsReference": "Brief original factual paraphrase with linked attribution. No copied photographs, videos, text blocks or traced artwork. ACE retains copyright; no open licence or bulk reuse permission claimed.",
+    "limitations": [
+      "Source-specific technique education, not an individualized prescription or injury-prevention guarantee.",
+      "No set, repetition, timed-rest or individual load prescription is taken from this source.",
+      "Exact publication date unavailable; the current page was inspected on 2026-12-17.",
+      "No independent human or clinical review."
+    ]
+  },
+  {
+    "id": "ace_decline_push_up_box_2017",
+    "title": "ACE Total-body Circuit Featuring the Plyometric Box — Decline or Incline Push-up",
+    "publisher": "American Council on Exercise; Makeba Edwards",
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/6431/total-body-circuit-featuring-the-plyometric-box/",
+    "sourceVersion": "2017-05-29; Decline or Incline Push-up section",
+    "sourceDate": "2017-05-29",
+    "evidenceType": "professional_summary",
+    "extractedAt": "2026-12-17T14:16:23Z",
+    "lastReviewedAt": "2026-12-17",
+    "reuse": "brief_factual_paraphrase",
+    "rightsReference": "Brief original factual paraphrase with linked attribution. No copied photographs, videos, text blocks or traced artwork. ACE retains copyright; no open licence or bulk reuse permission claimed.",
+    "limitations": [
+      "A technique description within a circuit article, not a controlled training study or an individualized prescription.",
+      "The article's circuit repetitions, rounds and rests are excluded from this exercise record.",
+      "No injury-prevention or universal suitability claim is inferred.",
+      "No independent human or clinical review."
+    ]
+  },
+  {
+    "id": "ace_lying_chest_fly_21",
+    "title": "ACE Lying Chest Fly",
+    "publisher": "American Council on Exercise",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/",
+    "sourceVersion": "Exercise Library 21; inspected written setup, execution and spotting guidance",
+    "sourceDate": null,
+    "evidenceType": "professional_summary",
+    "extractedAt": "2026-12-17T14:16:23Z",
+    "lastReviewedAt": "2026-12-17",
+    "reuse": "brief_factual_paraphrase",
+    "rightsReference": "Brief original factual paraphrase with linked attribution. No copied photographs, videos, text blocks or traced artwork. ACE retains copyright; no open licence or bulk reuse permission claimed.",
+    "limitations": [
+      "Source-specific technique education, not an individualized prescription or injury-prevention guarantee.",
+      "No set, repetition, timed-rest or individual load prescription is taken from this source.",
+      "Exact publication date unavailable; the current page was inspected on 2026-12-17.",
+      "No independent human or clinical review."
+    ]
+  },
+  {
+    "id": "ace_standing_chest_fly_160",
+    "title": "ACE Standing Chest Fly",
+    "publisher": "American Council on Exercise",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/160/standing-chest-fly/",
+    "sourceVersion": "Exercise Library 160; inspected written setup and execution instructions",
+    "sourceDate": null,
+    "evidenceType": "professional_summary",
+    "extractedAt": "2026-12-17T14:16:23Z",
+    "lastReviewedAt": "2026-12-17",
+    "reuse": "brief_factual_paraphrase",
+    "rightsReference": "Brief original factual paraphrase with linked attribution. No copied photographs, videos, text blocks or traced artwork. ACE retains copyright; no open licence or bulk reuse permission claimed.",
+    "limitations": [
+      "Source-specific technique education, not an individualized prescription or injury-prevention guarantee.",
+      "No set, repetition, timed-rest or individual load prescription is taken from this source.",
+      "Exact publication date unavailable; the current page was inspected on 2026-12-17.",
+      "No independent human or clinical review."
+    ]
+  },
+  {
+    "id": "original_ace_chest_cues_v1",
+    "title": "Original chest-exercise sequence cue diagrams",
+    "publisher": "Fitness OS repository",
+    "url": "https://github.com/YellankiKaushik/Gymuuuuuuu/tree/codex/fitness-os-completion/public/media",
+    "sourceVersion": "1.0.0; original text-and-shape sequence cues",
+    "sourceDate": "2026-12-17",
+    "evidenceType": "original_repository_work",
+    "extractedAt": "2026-12-17T14:16:23Z",
+    "lastReviewedAt": "2026-12-17",
+    "reuse": "original_work",
+    "rightsReference": "Original project SVG artwork. No third-party photographs, text blocks, diagrams or traced images are reproduced.",
+    "limitations": [
+      "Simple sequence cues only; not anatomical models, full demonstrations or individualized coaching.",
+      "Machine validation only; no independent human review."
+    ]
+  }
+]

@@ -396,6 +396,7 @@ select {
 .source-list p {
   font-size: 14px !important;
   color: var(--muted);
+  overflow-wrap: anywhere;
 }
 .source-list small {
   font-size: 12px;

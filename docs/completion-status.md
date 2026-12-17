@@ -1,34 +1,46 @@
 # Fitness OS completion status
 
-Branch: `codex/fitness-os-completion`
+Branch: codex/fitness-os-completion
 
-Baseline: `9a9a9891d44c54acd1d6a282b6d19d5864cbfcfa`
+Baseline: 9a9a9891d44c54acd1d6a282b6d19d5864cbfcfa
 
-Current starting commit: `9b18f67` (runbook correction cherry-picked)
+Functional checkpoint commit: ce5ed9fd177ce10f4576bbd1d5c5f8affd7db945
 
 Updated: 2026-12-17
 
 ## Milestones
 
-- [x] **A — Security:** pinned Node 24.24.0/npm 11.21.3; refreshed vulnerable npm dependency graph. Fresh full and production-only audits both report zero findings; clean `npm ci`, `npm run check`, and coverage passed (406 tests). The 2,958-case Chromium/Firefox/WebKit sweep was interrupted at 1,847 cases; three Chromium readiness timeouts passed when rerun individually. Repeat the full suite at Milestone D.
-- [x] **B — Functional completion:** Train, Eat, Track and Tools hubs connect the existing feature journeys, calculators, timers and records. The personal-plan muscle-to-history journey passes. A Chromium audit of all 703 concrete route/record URLs passed with no failures, including responsive overflow, accessibility, failed assets, runtime errors, external requests and expected HTTP status. The full results are in `docs/reports/content-completion.md` and `.json`.
-- [ ] **C — UI/UX:** fix verified responsive, interaction, and accessibility defects while preserving DESIGN.md.
-- [ ] **D — Release candidate:** complete clean install, checks, tests, browser/accessibility gates, build, and performance/closure checks; commit the exact candidate SHA.
-- [ ] **E — Verified content:** continue the remaining 900 identities in validated batches; keep unsupported facts unpublished.
-- [ ] **F — Release preparation:** prepare exact-SHA Preview/rollback instructions. No production deployment without owner approval of that SHA.
+- [x] A — Security: pinned Node 24.24.0/npm 11.21.3. Fresh full and production-only npm audits both report zero vulnerabilities; clean npm ci succeeded.
+- [x] B — Functionality: Train, Eat, Track and Tools connect existing modules and personal journeys. The Phase 20 muscle-to-history flow passes. The prior 703-URL audit passed; the post-batch 707-URL route audit is pending.
+- [x] C — UI/UX: responsive overflow from long source provenance hashes was fixed with safe wrapping. The hubs and four new exercise pages pass 168 Chromium/Firefox/WebKit checks across seven viewport widths. Accessibility scans that ran completed without reported axe violations; a single readiness timeout passed on isolated rerun.
+- [ ] D — Release candidate: full local checks, coverage, responsive checks and closure tests pass. Refresh the full route audit against the candidate commit, verify hosted CI and record the exact SHA.
+- [ ] E — Verified content: four source-grounded chest exercise identities added with original cue diagrams. Continue the remaining 896 identities; keep unsupported facts unpublished.
+- [ ] F — Release preparation: finish exact-SHA Preview/rollback instructions and owner checklist. No production deployment without approval for that SHA.
 
 ## Guardrails
 
-- Preserve existing personal data, IndexedDB schemas/migrations, backups, stable IDs, and routes.
-- Preserve untracked `GYM/` and ignored `data-imports/`; never commit either wholesale.
-- Human/physical-device checks and release approval remain separate from automated engineering gates.
+- Preserve IndexedDB schemas/migrations, backups, stable IDs and routes.
+- Preserve untracked GYM/ and ignored data-imports/; do not stage either.
+- Do not commit credentials, private records or unreviewed imports.
+- Human review, real-device checks and release approval remain separate from automated engineering gates.
 
-## Current checkpoint
+## Content checkpoint — 2026-12-17
 
-- Local Milestone A verification and all five hosted CI jobs passed for commit `81f6650e93139b28b41e0fca475b7f8a6559c475`.
-- A focused rerun of the three browser readiness failures passed on Chromium with one worker. No Firefox `NS_ERROR_FAILURE` was observed before the interrupted run.
-- Route-audit evidence now writes under ignored `route-test-results/audit`; the ignored `data-imports/` folder remains untouched.
-- Functional checkpoint: strict typecheck, lint, formatting, all 410 unit tests, production build, JavaScript budget (710,093 / 716,800 gzip bytes), public-data budget (429,525 gzip bytes), 7 focused Chromium hub/tool/Phase 20 journey tests, 25 owner UX browser checks, and the complete 703-URL route audit passed. Route evidence records tested implementation commit `2315b6b18b3a31b7ad46acf54a72d1dddea9df96`; later commits `3d93b86` and `3dfba0f` only corrected test expectations after the navigation label changed to Track.
-- Hosted CI for latest commit `3dfba0f4cac4bc7a038b2343e66ba414b7c804a4`: the full verification job passed; browser and accessibility shards are still running.
+- Published public factual records: 524; original planned unpublished identities remaining: 896.
+- Exercises: 36 published of 184, with 148 remaining. Other remaining counts: science 66, programs 46, foods 78, recovery/sleep/mobility 109, cardio/conditioning 189 and supplements 260.
+- Food identity mappings remain 78. No imported dataset or personal data changed.
+- Source details, limits and batch verification are recorded in reports/content-batch-2026-12-17.md.
+
+## Current verification checkpoint
+
+- Clean npm ci on Node 24.24.0/npm 11.21.3: passed; installer audit found zero vulnerabilities.
+- Fresh npm audit and npm audit --omit=dev: zero vulnerabilities.
+- npm run check after the responsive fix: passed formatting, lint, both strict TypeScript projects, content validation, all 411 unit tests, privacy audit, production build, search freshness, JavaScript and public-data budgets, and content audit.
+- Coverage: all 411 tests passed; 70.95% statements, 65.00% branches, 67.06% functions, 74.57% lines.
+- Browser regression: 2,975 passed; one Chromium five-second search-button hydration-readiness timeout on an unknown meal-template route. The exact case passed in isolation. No Firefox NS_ERROR_FAILURE occurred.
+- Responsive hubs/exercise pages: 168 passed across Chromium, Firefox and WebKit at 320, 375, 393, 768, 1024, 1280 and 1440px.
+- Accessibility suite: 623 passed; one five-second hydration-readiness timeout at 1024px. The exact case passed in isolation; other accessibility checks passed.
+- Backup/restore closure suite: 56 passed across Chromium, Firefox, WebKit, Android Chromium, iPhone WebKit and iPad WebKit.
+- Current candidate route audit and hosted CI remain pending. No production deployment was started.
 
 Update this file at milestone boundaries; keep current-run evidence distinct from historical reports.

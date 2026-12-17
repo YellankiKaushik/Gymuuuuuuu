@@ -56,6 +56,10 @@ describe("exercise governance", () => {
       "exercise_leg_extension",
       "exercise_barbell_bench_press",
       "exercise_close_grip_bench_press",
+      "exercise_incline_dumbbell_bench_press",
+      "exercise_decline_push_up",
+      "exercise_dumbbell_chest_fly",
+      "exercise_cable_chest_fly",
     ]);
     expect(getExerciseBySlug("barbell-bench-press")?.id).toBe(
       "exercise_barbell_bench_press",

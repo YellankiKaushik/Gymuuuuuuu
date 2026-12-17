@@ -1,0 +1,383 @@
+[
+  {
+    "sourceId": "ace_incline_chest_press_25",
+    "record": {
+      "id": "exercise_incline_dumbbell_bench_press",
+      "slug": "incline-dumbbell-bench-press",
+      "displayName": "Incline dumbbell bench press",
+      "aliases": [],
+      "exerciseType": "resistance-compound",
+      "contentStatus": "published",
+      "reviewRequired": false,
+      "difficulty": "beginner",
+      "mechanics": "compound",
+      "laterality": "bilateral",
+      "kineticChain": "open",
+      "movementPatternIds": ["pattern_horizontal_push"],
+      "equipmentIds": ["equipment_dumbbell", "equipment_bench"],
+      "environmentTags": ["commercial-gym", "home"],
+      "goalTags": ["general-fitness"],
+      "summary": "A two-dumbbell press performed on an inclined bench. This source-scoped version follows ACE setup and movement cues; it does not prescribe an individual training dose.",
+      "muscleRoles": [
+        {
+          "muscleId": "muscle_pectoralis_major",
+          "role": "context-dependent",
+          "qualifier": "Anatomy-based movement context only; no measured activation, isolation claim or muscle ranking is implied.",
+          "sourceIds": ["gray_1918_shoulder_thorax"]
+        }
+      ],
+      "technique": {
+        "setup": [
+          "Set the adjustable bench to the source's stated 45–60 degree incline and use a stable foot position.",
+          "Lie back with the head, shoulders, buttocks and feet supported; hold the dumbbells above the upper chest with wrists neutral and shoulders set down and back."
+        ],
+        "executionSteps": [
+          "Lower both dumbbells under control toward the upper chest, slightly toward the armpits; do not bounce at the bottom.",
+          "Press the dumbbells back above the shoulders while keeping the stated body contact points and neutral wrists."
+        ],
+        "finishOrReset": "Return the dumbbells to a secure starting or rack position with control; use a spotter if needed for the setup or return.",
+        "breathing": "The ACE guide cues an exhale during the press and an inhale during the lowering phase.",
+        "rangeOfMotion": "Use the controlled range described by ACE and stop the descent before losing the stated shoulder or body position.",
+        "keyCheckpoints": [
+          "Feet and the head, shoulders and buttocks stay supported.",
+          "Wrists stay neutral and the dumbbells do not bounce off the chest."
+        ],
+        "spottingNotes": "ACE includes spotting guidance; have a capable spotter assist when needed to place or return the dumbbells safely."
+      },
+      "mistakes": [
+        {
+          "mistake": "Bouncing the dumbbells at the bottom of the press.",
+          "whyItMatters": "The ACE technique instructions call for a controlled lowering and press without bouncing.",
+          "correction": "Lower under control and reverse direction smoothly within the described range.",
+          "severity": "performance",
+          "sourceIds": ["ace_incline_chest_press_25"]
+        }
+      ],
+      "programmingGuidance": [
+        {
+          "context": "general-fitness",
+          "guidanceStatus": "insufficient-evidence",
+          "setRange": null,
+          "repRange": null,
+          "durationSeconds": null,
+          "restSeconds": null,
+          "loadNotes": "No individual load is inferred.",
+          "qualifier": "The technique source does not establish an individual set, repetition, timed-rest, duration or load prescription.",
+          "confidence": "limited",
+          "sourceIds": ["ace_incline_chest_press_25"]
+        }
+      ],
+      "safety": {
+        "stopSignals": [
+          "Stop if movement causes pain, loss of control or feeling unwell."
+        ],
+        "prerequisites": [
+          "Use a stable adjustable bench and a load you can place and return safely; arrange a spotter when needed."
+        ],
+        "notMedicalAdvice": true,
+        "notes": "Technique education only. It does not establish personal suitability, medical clearance or a guaranteed injury-prevention method."
+      },
+      "media": [
+        {
+          "id": "diagram_exercise_incline_dumbbell_press_v1",
+          "kind": "diagram",
+          "provider": "Fitness OS repository",
+          "url": "/media/incline-dumbbell-press-cue.svg",
+          "alt": "Original three-step text schematic for the inclined dumbbell press; a sequence cue, not an anatomical model or complete demonstration.",
+          "license": "Original project artwork; repository-owned",
+          "credit": "Fitness OS / original repository SVG",
+          "reviewStatus": "reviewed",
+          "reviewedAt": "2026-12-17",
+          "whySelected": "Machine-checked against the linked written setup and movement cues. No independent human technique review."
+        }
+      ],
+      "version": "1.0.0"
+    }
+  },
+  {
+    "sourceId": "ace_decline_push_up_box_2017",
+    "record": {
+      "id": "exercise_decline_push_up",
+      "slug": "decline-push-up",
+      "displayName": "Decline push-up",
+      "aliases": [],
+      "exerciseType": "bodyweight-strength",
+      "contentStatus": "published",
+      "reviewRequired": false,
+      "difficulty": "intermediate",
+      "mechanics": "compound",
+      "laterality": "bilateral",
+      "kineticChain": "closed",
+      "movementPatternIds": [
+        "pattern_horizontal_push",
+        "pattern_anti_extension"
+      ],
+      "equipmentIds": ["equipment_bodyweight", "equipment_bench"],
+      "environmentTags": ["home", "commercial-gym"],
+      "goalTags": ["general-fitness"],
+      "summary": "A push-up variation with the feet elevated and hands on the floor. This record follows ACE's box variation and its whole-body alignment cue, without importing the article's circuit dose.",
+      "muscleRoles": [
+        {
+          "muscleId": "muscle_pectoralis_major",
+          "role": "context-dependent",
+          "qualifier": "Anatomy-based movement context only; no measured activation, isolation claim or muscle ranking is implied.",
+          "sourceIds": ["gray_1918_shoulder_thorax"]
+        }
+      ],
+      "technique": {
+        "setup": [
+          "Place both feet on a stable raised box and both hands on the floor in a secure push-up position.",
+          "Before moving, align the trunk and neck so the body can move as one unit."
+        ],
+        "executionSteps": [
+          "Bend the elbows to lower the body while maintaining the whole-body alignment described by ACE.",
+          "Press through the hands to return to the starting position without letting the back or neck sag."
+        ],
+        "finishOrReset": "Reset the feet and hands securely before another repetition; choose a lower incline variation if this setup cannot be controlled.",
+        "rangeOfMotion": "Use only a range that preserves the source's whole-body alignment cue.",
+        "keyCheckpoints": [
+          "Hands and elevated feet remain stable.",
+          "The body moves as one unit without the back or neck sagging."
+        ]
+      },
+      "relationships": {
+        "regressionIds": ["exercise_incline_push_up"]
+      },
+      "mistakes": [
+        {
+          "mistake": "Allowing the back or neck to sag instead of moving as one unit.",
+          "whyItMatters": "This breaks the body alignment cue stated in the source.",
+          "correction": "End the repetition or use the easier incline variation until the whole-body position can be maintained.",
+          "severity": "performance",
+          "sourceIds": ["ace_decline_push_up_box_2017"]
+        }
+      ],
+      "programmingGuidance": [
+        {
+          "context": "general-fitness",
+          "guidanceStatus": "insufficient-evidence",
+          "setRange": null,
+          "repRange": null,
+          "durationSeconds": null,
+          "restSeconds": null,
+          "loadNotes": "Bodyweight variation; no individual training dose is inferred.",
+          "qualifier": "The linked circuit article's repetition and rest instructions are not treated as an individual exercise prescription.",
+          "confidence": "limited",
+          "sourceIds": ["ace_decline_push_up_box_2017"]
+        }
+      ],
+      "safety": {
+        "stopSignals": [
+          "Stop if movement causes pain, loss of control or feeling unwell."
+        ],
+        "prerequisites": [
+          "Use a stable raised surface and maintain the whole-body alignment described by ACE; choose the easier incline version if that position cannot be held."
+        ],
+        "notMedicalAdvice": true,
+        "notes": "Technique education only. It does not establish personal suitability, medical clearance or a guaranteed injury-prevention method."
+      },
+      "media": [
+        {
+          "id": "diagram_exercise_decline_push_up_v1",
+          "kind": "diagram",
+          "provider": "Fitness OS repository",
+          "url": "/media/decline-push-up-cue.svg",
+          "alt": "Original three-step text schematic for an elevated-foot push-up; a sequence cue, not an anatomical model or complete demonstration.",
+          "license": "Original project artwork; repository-owned",
+          "credit": "Fitness OS / original repository SVG",
+          "reviewStatus": "reviewed",
+          "reviewedAt": "2026-12-17",
+          "whySelected": "Machine-checked against the linked written whole-body alignment cue. No independent human technique review."
+        }
+      ],
+      "version": "1.0.0"
+    }
+  },
+  {
+    "sourceId": "ace_lying_chest_fly_21",
+    "record": {
+      "id": "exercise_dumbbell_chest_fly",
+      "slug": "dumbbell-chest-fly",
+      "displayName": "Dumbbell chest fly",
+      "aliases": [],
+      "exerciseType": "resistance-isolation",
+      "contentStatus": "published",
+      "reviewRequired": false,
+      "difficulty": "intermediate",
+      "mechanics": "isolation",
+      "laterality": "bilateral",
+      "kineticChain": "open",
+      "movementPatternIds": ["pattern_horizontal_push"],
+      "equipmentIds": ["equipment_dumbbell", "equipment_bench"],
+      "environmentTags": ["commercial-gym", "home"],
+      "goalTags": ["general-fitness"],
+      "summary": "A lying dumbbell fly performed on a flat bench with a small, consistent elbow bend. This source-scoped technique record does not prescribe sets, repetitions, rest or load.",
+      "muscleRoles": [
+        {
+          "muscleId": "muscle_pectoralis_major",
+          "role": "context-dependent",
+          "qualifier": "Anatomy-based movement context only; no measured activation, isolation claim or muscle ranking is implied.",
+          "sourceIds": ["gray_1918_shoulder_thorax"]
+        }
+      ],
+      "technique": {
+        "setup": [
+          "Lie on a flat bench with feet supported and head, shoulders and buttocks in contact with the bench.",
+          "Hold the dumbbells above the chest with neutral wrists and a slight bend in both elbows; keep the shoulders set down and back."
+        ],
+        "executionSteps": [
+          "Open the arms in a wide controlled arc while keeping the same slight elbow bend.",
+          "Stop the lowering phase around chest or shoulder level, then bring the weights back above the chest along the same arc."
+        ],
+        "finishOrReset": "Return the dumbbells to a secure position with control; use a spotter if needed to place or return them.",
+        "rangeOfMotion": "Do not lower beyond the chest or shoulder level described by the source.",
+        "keyCheckpoints": [
+          "Keep the small elbow bend consistent through the arc.",
+          "Keep the head, shoulders and buttocks supported and do not bounce at the bottom."
+        ],
+        "spottingNotes": "ACE includes spotting guidance; have a capable spotter assist when needed to place or return the dumbbells safely."
+      },
+      "mistakes": [
+        {
+          "mistake": "Changing the elbow bend substantially during the fly arc.",
+          "whyItMatters": "The source describes keeping a slight elbow bend through the movement.",
+          "correction": "Choose a controllable load and keep the same small elbow bend as the arms open and return.",
+          "severity": "performance",
+          "sourceIds": ["ace_lying_chest_fly_21"]
+        }
+      ],
+      "programmingGuidance": [
+        {
+          "context": "general-fitness",
+          "guidanceStatus": "insufficient-evidence",
+          "setRange": null,
+          "repRange": null,
+          "durationSeconds": null,
+          "restSeconds": null,
+          "loadNotes": "No individual load is inferred.",
+          "qualifier": "The technique source does not establish an individual set, repetition, timed-rest, duration or load prescription.",
+          "confidence": "limited",
+          "sourceIds": ["ace_lying_chest_fly_21"]
+        }
+      ],
+      "safety": {
+        "stopSignals": [
+          "Stop if movement causes pain, loss of control or feeling unwell."
+        ],
+        "prerequisites": [
+          "Use a stable flat bench and a load you can place and return safely; arrange a spotter when needed."
+        ],
+        "notMedicalAdvice": true,
+        "notes": "Technique education only. It does not establish personal suitability, medical clearance or a guaranteed injury-prevention method."
+      },
+      "media": [
+        {
+          "id": "diagram_exercise_dumbbell_chest_fly_v1",
+          "kind": "diagram",
+          "provider": "Fitness OS repository",
+          "url": "/media/dumbbell-chest-fly-cue.svg",
+          "alt": "Original three-step text schematic for the lying dumbbell fly; a sequence cue, not an anatomical model or complete demonstration.",
+          "license": "Original project artwork; repository-owned",
+          "credit": "Fitness OS / original repository SVG",
+          "reviewStatus": "reviewed",
+          "reviewedAt": "2026-12-17",
+          "whySelected": "Machine-checked against the linked written movement cues. No independent human technique review."
+        }
+      ],
+      "version": "1.0.0"
+    }
+  },
+  {
+    "sourceId": "ace_standing_chest_fly_160",
+    "record": {
+      "id": "exercise_cable_chest_fly",
+      "slug": "cable-chest-fly",
+      "displayName": "Cable chest fly",
+      "aliases": [],
+      "exerciseType": "resistance-isolation",
+      "contentStatus": "published",
+      "reviewRequired": false,
+      "difficulty": "intermediate",
+      "mechanics": "isolation",
+      "laterality": "bilateral",
+      "kineticChain": "open",
+      "movementPatternIds": ["pattern_horizontal_push"],
+      "equipmentIds": ["equipment_cable"],
+      "environmentTags": ["commercial-gym"],
+      "goalTags": ["general-fitness"],
+      "summary": "A standing cable fly that brings the handles together in front of the body. This record follows ACE pulley position and controlled-arm cues without assuming an individual training dose.",
+      "muscleRoles": [
+        {
+          "muscleId": "muscle_pectoralis_major",
+          "role": "context-dependent",
+          "qualifier": "Anatomy-based movement context only; no measured activation, isolation claim or muscle ranking is implied.",
+          "sourceIds": ["gray_1918_shoulder_thorax"]
+        }
+      ],
+      "technique": {
+        "setup": [
+          "Set the cable pulleys slightly above shoulder height and attach secure handles.",
+          "Stand forward from the machine with arms open to the sides, wrists neutral and elbows softly bent."
+        ],
+        "executionSteps": [
+          "Bring both hands together in front of the body while keeping a small bend in the elbows.",
+          "Pause briefly, then return the arms slowly to the open position under control."
+        ],
+        "finishOrReset": "Return to the starting position slowly and check the handle and pulley setup before changing resistance.",
+        "rangeOfMotion": "Use a controlled arc that preserves the soft elbow bend and comfortable shoulder position.",
+        "keyCheckpoints": [
+          "Pulleys begin slightly above shoulder height.",
+          "Elbows remain softly bent and the return is controlled."
+        ]
+      },
+      "mistakes": [
+        {
+          "mistake": "Letting the handles return abruptly rather than controlling the opening phase.",
+          "whyItMatters": "The ACE guide describes a slow return to the starting position.",
+          "correction": "Reduce resistance as needed and guide the handles back slowly.",
+          "severity": "performance",
+          "sourceIds": ["ace_standing_chest_fly_160"]
+        }
+      ],
+      "programmingGuidance": [
+        {
+          "context": "general-fitness",
+          "guidanceStatus": "insufficient-evidence",
+          "setRange": null,
+          "repRange": null,
+          "durationSeconds": null,
+          "restSeconds": null,
+          "loadNotes": "No individual load is inferred.",
+          "qualifier": "The technique source does not establish an individual set, repetition, timed-rest, duration or load prescription.",
+          "confidence": "limited",
+          "sourceIds": ["ace_standing_chest_fly_160"]
+        }
+      ],
+      "safety": {
+        "stopSignals": [
+          "Stop if movement causes pain, loss of control or feeling unwell."
+        ],
+        "prerequisites": [
+          "Know how to set the cable station and secure the handles; use resistance that can be returned under control."
+        ],
+        "notMedicalAdvice": true,
+        "notes": "Technique education only. It does not establish personal suitability, medical clearance or a guaranteed injury-prevention method."
+      },
+      "media": [
+        {
+          "id": "diagram_exercise_cable_chest_fly_v1",
+          "kind": "diagram",
+          "provider": "Fitness OS repository",
+          "url": "/media/cable-chest-fly-cue.svg",
+          "alt": "Original three-step text schematic for the standing cable fly; a sequence cue, not an anatomical model or complete demonstration.",
+          "license": "Original project artwork; repository-owned",
+          "credit": "Fitness OS / original repository SVG",
+          "reviewStatus": "reviewed",
+          "reviewedAt": "2026-12-17",
+          "whySelected": "Machine-checked against the linked written pulley and movement cues. No independent human technique review."
+        }
+      ],
+      "version": "1.0.0"
+    }
+  }
+]

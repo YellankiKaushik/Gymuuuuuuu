@@ -1,0 +1,18 @@
+{
+  "extractedAt": "2026-12-17T14:16:23Z",
+  "definitionsSha256": "b0cd4d1beaac3e948b214f1b3e7d4a761e062ba18cf68b6064d022f9edf33433",
+  "sourcesSha256": "e15c6f41f6ed0fa115dac0c50e19e01a97c7dff159a752d3f14cd76b70dc958b",
+  "recordIds": [
+    "exercise_incline_dumbbell_bench_press",
+    "exercise_decline_push_up",
+    "exercise_dumbbell_chest_fly",
+    "exercise_cable_chest_fly"
+  ],
+  "mediaHashes": {
+    "/media/dumbbell-chest-fly-cue.svg": "c9fd44dfeb821d443f32c53d43b6fea9f4d6750aa68132d80578b45b33378f1b",
+    "/media/decline-push-up-cue.svg": "352db31b05d54290a544c39ee9b4663164e7d95a56d137cffe280a56efb08824",
+    "/media/cable-chest-fly-cue.svg": "debf02a3d334d02b9718386d70fcbb01d0e382504e2611e913b185c729f82fc6",
+    "/media/incline-dumbbell-press-cue.svg": "74dad0addd4e75853a767dbf0e06e445468e2ff808cc3a62e00dc20f5a1d9071"
+  },
+  "reviewMethod": "Inspected ACE exercise instructions; recorded brief original technique paraphrases, historical anatomy limits, stable identities, and machine-validated original SVG cues; no independent human or clinical review."
+}
