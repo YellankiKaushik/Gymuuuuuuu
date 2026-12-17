@@ -11,9 +11,9 @@ Updated: 2026-12-17
 ## Milestones
 
 - [x] A — Security: pinned Node 24.24.0/npm 11.21.3. Fresh full and production-only npm audits both report zero vulnerabilities; clean npm ci succeeded.
-- [x] B — Functionality: Train, Eat, Track and Tools connect existing modules and personal journeys. The Phase 20 muscle-to-history flow passes. The prior 703-URL audit passed; the post-batch 707-URL route audit is pending.
+- [x] B — Functionality: Train, Eat, Track and Tools connect existing modules and personal journeys. The Phase 20 muscle-to-history flow passes. All 707 route/record URLs pass on the current candidate.
 - [x] C — UI/UX: responsive overflow from long source provenance hashes was fixed with safe wrapping. The hubs and four new exercise pages pass 168 Chromium/Firefox/WebKit checks across seven viewport widths. Accessibility scans that ran completed without reported axe violations; a single readiness timeout passed on isolated rerun.
-- [ ] D — Release candidate: full local checks, coverage, responsive checks and closure tests pass. Refresh the full route audit against the candidate commit, verify hosted CI and record the exact SHA.
+- [ ] D — Release candidate: full local checks, coverage, responsive checks, closure tests and all 707 route/record checks pass. Frozen application candidate: cb249a765bd5d42eb76b9eff12b4ddef7379b70f. Push this branch and verify hosted CI; route evidence is recorded in the content-completion report.
 - [ ] E — Verified content: four source-grounded chest exercise identities added with original cue diagrams. Continue the remaining 896 identities; keep unsupported facts unpublished.
 - [ ] F — Release preparation: finish exact-SHA Preview/rollback instructions and owner checklist. No production deployment without approval for that SHA.
 
@@ -41,6 +41,6 @@ Updated: 2026-12-17
 - Responsive hubs/exercise pages: 168 passed across Chromium, Firefox and WebKit at 320, 375, 393, 768, 1024, 1280 and 1440px.
 - Accessibility suite: 623 passed; one five-second hydration-readiness timeout at 1024px. The exact case passed in isolation; other accessibility checks passed.
 - Backup/restore closure suite: 56 passed across Chromium, Firefox, WebKit, Android Chromium, iPhone WebKit and iPad WebKit.
-- Current candidate route audit and hosted CI remain pending. No production deployment was started.
+- Current candidate route audit: 707 passed, 0 failed, 0 unmeasured. Hosted CI remains pending push. No production deployment was started.
 
 Update this file at milestone boundaries; keep current-run evidence distinct from historical reports.
