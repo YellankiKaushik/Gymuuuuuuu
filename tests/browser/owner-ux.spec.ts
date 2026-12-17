@@ -140,7 +140,7 @@ for (const [width, height] of [
         "Train",
         "Eat",
         "Recover",
-        "Progress",
+        "Track",
         "Tools",
         "Saved",
         "Settings",
