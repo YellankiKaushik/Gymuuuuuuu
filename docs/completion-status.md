@@ -13,7 +13,7 @@ Updated: 2026-12-17
 - [x] A — Security: pinned Node 24.24.0/npm 11.21.3. Fresh full and production-only npm audits both report zero vulnerabilities; clean npm ci succeeded.
 - [x] B — Functionality: Train, Eat, Track and Tools connect existing modules and personal journeys. The Phase 20 muscle-to-history flow passes. All 709 current route/record URLs pass.
 - [x] C — UI/UX: responsive overflow from long source provenance hashes was fixed with safe wrapping. The hubs and six new exercise pages pass 210 Chromium/Firefox/WebKit checks across seven viewport widths. Accessibility scans that ran completed without reported axe violations; a single readiness timeout passed on isolated rerun.
-- [ ] D — Release candidate: full local checks, coverage, responsive checks, closure tests and all 709 route/record checks pass. The updated candidate still needs a commit, branch push and successful hosted CI before it can be frozen. Previous candidate `cb249a765bd5d42eb76b9eff12b4ddef7379b70f` is superseded for this batch.
+- [ ] D — Release candidate: full local checks, coverage, responsive checks, closure tests and all 709 route/record checks pass against app candidate `ba0b3a7944f37e226132448a4ef98320f87dd0d6`. Hosted CI must pass on the pushed completion branch before this can be frozen. Previous candidate `cb249a765bd5d42eb76b9eff12b4ddef7379b70f` is superseded for this batch.
 - [ ] E — Verified content: six source-grounded exercise identities added with original cue diagrams. Continue the remaining 894 identities; keep unsupported facts unpublished.
 - [ ] F — Release preparation: finish exact-SHA Preview/rollback instructions and owner checklist. No production deployment without approval for that SHA.
 
