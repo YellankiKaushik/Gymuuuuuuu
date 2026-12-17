@@ -58,7 +58,7 @@ Open `/workout/plans` from the workout navigation or an eligible exercise's **Ad
 
 ## Run locally
 
-Use **Node.js 24.22.1**, pinned in `.nvmrc` and `.node-version` for version managers and CI. The declared package manager remains **npm 11.9.0**; compatible npm 11 releases satisfy `>=11.9.0 <12`. `package.json` requires Node `>=24.22.1 <25`. The Node 24 security update includes patched bundled Undici; an npm package update does not replace Node's internal copy. Keep `package-lock.json` and use npm.
+Use **Node.js 24.24.0**, pinned in `.nvmrc` and `.node-version` for version managers and CI. The declared package manager is **npm 11.21.3**, bundled with this Node release. `package.json` requires Node `>=24.24.0 <25` and npm `>=11.21.3 <12`. Node 24.24.0 is a security release with bundled runtime dependency updates; an npm package update does not replace Node's internal copies. Keep `package-lock.json` and use npm.
 
 From the repository root:
 

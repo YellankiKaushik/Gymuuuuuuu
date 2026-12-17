@@ -20,8 +20,8 @@ that policy. A Git push alone must not deploy this candidate.
    entry as a static file. Nitro's Vercel preset produces platform output; the local
    production equivalent uses `.output/server/index.mjs` through `npm start`.
 3. Choose **Node.js 24.x** in Build and Deployment settings. Local/CI verification
-   requires Node 24.22.1 or a compatible later Node 24 security release and
-   npm >=11.9.0 <12. The committed pins and package metadata are authoritative. Vercel controls
+   requires Node 24.24.0 or a compatible later Node 24 security release and
+   npm >=11.21.3 <12. The committed pins and package metadata are authoritative. Vercel controls
    minor/patch runtime updates, so inspect actual build versions and investigate any
    engine mismatch. Keep `package-lock.json`; do not switch package managers.
 4. Configure the sole required public setting, `VITE_PUBLIC_APP_ORIGIN`, to the

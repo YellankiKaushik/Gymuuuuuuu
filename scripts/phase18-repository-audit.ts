@@ -68,15 +68,15 @@ if (
   );
 }
 if (
-  pkg.packageManager !== "npm@11.9.0" ||
-  !pkg.engines.node.includes("24.22.1") ||
-  !pkg.engines.npm.includes("11.9.0")
+  pkg.packageManager !== "npm@11.21.3" ||
+  !pkg.engines.node.includes("24.24.0") ||
+  !pkg.engines.npm.includes("11.21.3")
 ) {
   failures.push(
     "package.json must declare the supported pinned Node 24/npm 11 toolchain.",
   );
 }
-if (nvmVersion !== "24.22.1" || nodeVersion !== nvmVersion)
+if (nvmVersion !== "24.24.0" || nodeVersion !== nvmVersion)
   failures.push(
     ".nvmrc and .node-version must pin the same supported Node patch.",
   );
