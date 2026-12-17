@@ -32,7 +32,7 @@ it("Home and workflow diagrams link only to existing destinations", () => {
     "Train",
     "Eat",
     "Recover",
-    "Progress",
+    "Track",
     "Tools &amp; data",
   ])
     expect(html).toContain(title);
